@@ -1,13 +1,14 @@
-﻿# my.gov.uz Widget — ARCHSTYLE Group
+﻿# Arx Yordamchi — ARCHSTYLE Group
 
-Windows kompyuterlar uchun `my.gov.uz` ariza holatini tekshiruvchi vidjet (Python o'rnatish shart emas).
+Windows kompyuterlar uchun arxitektura, qurilish, kadastr va `my.gov.uz` xizmatlari bo'yicha Desktop vidjet (Python o'rnatish shart emas).
 
 ## Yuklab olish (1 bosishda)
 - **To'g'ridan-to'g'ri dastur (`.exe`):** [mygov-widget.exe](https://github.com/aabduraxmonxojayev-afk/mygov-widget/raw/main/mygov-widget.exe)
-- **Arxiv (avto-zapusk o'rnatgich bilan):** [mygov-widget-exe.zip](https://github.com/aabduraxmonxojayev-afk/mygov-widget/raw/main/mygov-widget-exe.zip)
+- **Arxiv:** [mygov-widget-exe.zip](https://github.com/aabduraxmonxojayev-afk/mygov-widget/raw/main/mygov-widget-exe.zip)
 
 ## Imkoniyatlari
-- Ariza raqami va parol orqali `my.gov.uz` dan holatni tekshirish va tiniq PDF ochish
-- PDF fayl yoki rasm (skrinshot) tashlash (`Drag & Drop`) orqali raqam va parolni avtomatik topish
-- Arizalarni saqlab qo'yish va tuman nomini avto-taklif qilish
+- `my.gov.uz` ariza raqami/parol yoki PDF/rasm (`Drag & Drop`) orqali holatni tekshirish va tiniq PDF ochish
+- `my.gov.uz` shaxsiy kabinet va bildirishnomalar (`🔔`) monitoringi
+- **★ Foydali**: Qo'shnilar rozilik xati (A4 PDF), `davreestr.uz` kadastr PDF, `dshk.shaffofqurilish.uz` Bosh reja + Qizil chiziqlar xaritasi va `age.tashkent.uz` Bino yoshi + rasmi
+- **? Yordam**: muammo matni yoki skrinshotini to'g'ridan-to'g'ri adminga yuborish
 - GitHub orqali avtomatik yangilanish
