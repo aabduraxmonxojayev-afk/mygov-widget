@@ -7,8 +7,8 @@ Windows va Mac kompyuterlar uchun arxitektura, qurilish, kadastr va `my.gov.uz` 
 - **Arxiv:** [mygov-widget-exe.zip](https://github.com/aabduraxmonxojayev-afk/mygov-widget/raw/main/mygov-widget-exe.zip)
 
 ### Mac uchun
-- **Apple chipli Mac (M1, M2, M3 va yangilari):** [ArxYordamchi-mac-apple.dmg](https://github.com/aabduraxmonxojayev-afk/mygov-widget/releases/download/v1.17.1/ArxYordamchi-mac-apple.dmg)
-- **Intel protsessorli Mac:** [ArxYordamchi-mac-intel.dmg](https://github.com/aabduraxmonxojayev-afk/mygov-widget/releases/download/v1.17.1/ArxYordamchi-mac-intel.dmg)
+- **Apple chipli Mac (M1, M2, M3 va yangilari):** [ArxYordamchi-mac-apple.dmg](https://github.com/aabduraxmonxojayev-afk/mygov-widget/releases/download/v1.18.0/ArxYordamchi-mac-apple.dmg)
+- **Intel protsessorli Mac:** [ArxYordamchi-mac-intel.dmg](https://github.com/aabduraxmonxojayev-afk/mygov-widget/releases/download/v1.18.0/ArxYordamchi-mac-intel.dmg)
 
 Qaysi biri kerakligini Mac'ning chap yuqorisidagi olma belgisi → «About This Mac» («Об этом Mac») ko'rsatadi.
 
